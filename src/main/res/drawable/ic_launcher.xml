@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 深色圆角底 -->
+    <path android:fillColor="#1C2630"
+        android:pathData="M8,4 L40,4 Q44,4 44,8 L44,40 Q44,44 40,44 L8,44 Q4,44 4,40 L4,8 Q4,4 8,4 Z" />
+    <!-- 图片山景 -->
+    <path android:fillColor="#4FC3F7"
+        android:pathData="M8,34 L19,21 L26,28 L31,22 L40,34 Z" />
+    <!-- 太阳 -->
+    <path android:fillColor="#FFD54F"
+        android:pathData="M31,12 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
